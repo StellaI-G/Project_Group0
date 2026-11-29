@@ -75,7 +75,7 @@ NOT_FEATURES = ["hhid", "hhea", "prop", "share", "pcexppred", "fold"] + TARGETS
 # ---------------------------------------------------------------------------
 # numbers: impute, Yeo-Johnson on the skewed ones, then scale (linear models, NN)
 #   missing values left by the cleaning: pcfloor (51), hhage and hhage2 (6 each) -> training median;
-#   depratio (220, no member aged 15-64) -> training maximum (outline section 2), flagged by no_workingage;
+#   depratio (220, no member aged 15-64) -> training median, flagged by no_workingage;
 #   a few asset counts where the item is owned but the number is unknown -> training median
 NUMERIC = ["pcfloor", "hhsize", "hhsize2", "age04", "eschild", "jschild", "sschild",
            "depratio", "hhage", "hhage2", "vill2dist"] + B_COUNTS
