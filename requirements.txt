@@ -1,6 +1,9 @@
-# Python 3.15.2
+# Package versions; tested with Python 3.15.2.
+# Install Python separately; pip installs only the packages listed below.
 pandas==3.1.1
 numpy==2.5.5
 scikit-learn==1.9.1
 matplotlib==3.11.2
 ipykernel==7.4.0
+# Needed for %run calls that execute other notebooks.
+nbformat==5.10.4
